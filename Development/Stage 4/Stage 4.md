@@ -290,8 +290,8 @@ $$
 $$ 
 
 This made the game hard to play because it was not possible to see either characters' health until they were dead.
-![[absolutely_epic_combo.mp4]]
-[[absolutely_epic_combo.mp4]]
+![[health_bar_testing.mp4]]
+[[health_bar_testing.mp4]]
 (The player in the video  has been given extended range of attack, such that the bug can be properly seen)
 I fixed it by removing the unnecessary rounding to yield: 
 ``` java 
@@ -421,5 +421,5 @@ public void augment(int amount){
 ```
 By redefining the image, we gain full mutability, which was hard to access through the global variable with two methods. Here is the result:
 ![[stamina_overlay_working.mp4]]
-[stamina_overlay_working.mp4]
+[[stamina_overlay_working.mp4]]
 This concluded stage 4.

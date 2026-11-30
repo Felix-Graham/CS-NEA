@@ -6,9 +6,6 @@
 ![[Analysis.pdf]]
 # Designing 
 ![[developmentPlan]]
-![[GUI Design Justifications]]
-![[Tests]]
-![[Post Development Plan]]
 
 # Development 
 ![[Stage 1]]

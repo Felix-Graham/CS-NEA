@@ -7,7 +7,7 @@ For each feature at least one test will be written to demonstrate its functional
 - [x] Health and Stamina bars with fixed position [[Additional Stage#Fixed Position]]
 - [x] Better pause command 
 - [x] Directional knockback
-- [ ] Enemy image changes as scaled 
+- [x] Enemy image changes as scaled 
 - [x] Better sprites and background
 ### Tests 
 - [x] Bars do not move
@@ -15,7 +15,7 @@ For each feature at least one test will be written to demonstrate its functional
 - [x] Stamina overlay stays as it shoud
 - [ ] Pressing '`p`' toggles the paused state of the game 
 - [x] Knockback is applied to either Person away from the aggressor
-- [ ] Enemy image changes when necessary with scale applied 
+- [x] Enemy image changes when necessary with scale applied 
 - [x] Sprites rendered look professional and convey the feel of the game 
 - [x] Background makes the setting feel as the title implies 
 
@@ -136,6 +136,7 @@ I then decided to re-implement the pause system from scratch. Here are some of t
 - It will be included in the `reset_values()` method in both `LoseScreen` and `WinScreen` because it will be static.
 ![[pausing_update.svg]]
 After implementing this and removing all of the clutter, the pausing system is fully functional. I also kept the `pause_wait()` method, one which pauses for a specified number of `act()` calls before un-pausing. 
+Unfortunately this did not work when it came to test this feature. To effectively pause with the 'p' key, I had to press it multiple times with varied results. I have decided to leave this unfixed since it is not an essential feature and has, as far as I can see, no clear solution.
 ### Better GUI and Theming
 #### Background 
 I am aiming for a background which conveys a jaunty yet familiar sentiment. I have found three reference images, from each I have selected colours and features which I like and would like to incorporate in my game.  
@@ -295,3 +296,24 @@ Unlike the start button, I have completely re-designed how this functions. Outsi
 These things are designed to imply an increase in difficulty with each step right. First is some half finished, broken glasses of apple juice, then to the right of that a full glass and finally a luminous green bucket. This hand:
 ![[hand.png|74]]
 will move from left to right under each of these wares. This makes the difficulty-by-thirds system far more obvious and adds to the style of the game.
+To ensure that my methods were functioning as intended for finding the appropriate difficulty via hand position, I used the `colour_by_third()` method one last time:
+![[new slider testing.mp4]]
+[[new slider testing.mp4]]
+Thankfully everything matched up so I removed the method as it will no longer be used. 
+This new system may make the exact difficulty a little ambiguous for new players, so in future I will address that with a more user friendly  GUI. 
+### Fixing the Sprite Scaling 
+To fix the sprite scaling system for the enemy, I have designed a framework where the sprites and their sizes are loaded for a `Person` at the constructor level. 
+![[sprite system.svg]]
+This also makes image changing everywhere much easier because the scaled version is already stored in a global variable. 
+As a result of this ease of use, I have decided to implement this in the `Player` class where `IMAGE_SCALE=1`.
+![[sprites.mp4]]
+[[sprites.mp4]]
+### Next Steps 
+Due to the impending code deadline on this project, I decided to leave everything there. This means that there are of course some features which I feel could improve my game but have not been implemented. The following list is of features desired both by myself and my target audience from my design survey. 
+
+| Feature                    | Explanation                                                                                                                                                                                                                                                       | Survey Rating | Limitation                                                                                                                                                                                         |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Additional Attacks (moves) | Each `Person` could have a greater range of attacks such as a flying kick.                                                                                                                                                                                        | $8.80$        | This would require more sprites and cases for collisions, damage and knockback.                                                                                                                    |
+| 'Combo-Moves'              | By rapidly entering in a combination of buttons or mouse-clicks the player's avatar would perform a special move with more damage and special effects.                                                                                                            | $8.50$        | A player may accidentally perform unwanted moves by clicking too fast. It would also add an unnecessary level of complexity to both the code and the game.                                         |
+| Character Customisation    | An new menu allows the user to add to their avatar cosmetics such as clothing, headwear or hair colour.                                                                                                                                                           | $7.20$        | This could have been an entire game in itself, it would require a great amount of extra time. I would also have to draw enough sprites for it to feel worth it, which is also very time consuming. |
+| Exponential Knockback      | The knockback applied starts at 0 after a period of not attacking. Each extra attack adds an exponential amount until an identified break in the attacks when the sum of this knockback is applied, popular in games such as Street Fighter and Super Smash Bros. | $7.60$        | I would have really liked to implement this feature, which would not be too difficult. If I had more time I would.                                                                                 |

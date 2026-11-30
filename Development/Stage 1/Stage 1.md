@@ -50,7 +50,8 @@ Same as `stamina` but with more direct consequences. Stamina is designed to limi
 This is the first major error which I encountered. I was overambitious in my designing of a jump method, and wanted it to be physically accurate, using equations of motion. The problem with this was that Greenfoot would not have been able to move an object a fractional number of pixels, meaning that my `JUMP_VELOCITY_INIT` and `GRAVITY` variables would not be viable, even if I were to round them. I tried to solve this by multiplying the number of pixels in the world by 100, in order to do the same to the variables and reduce the rounding errors. This would not work due to Greenfoot's own limit on pixels. This led to me having to scrap this idea.
 ### Moving and Jumping Proof
 ![[moving_and_jumping.mp4]]
-In this video (moving_and_jumping.mp4), we can see the player moving and jumping, through the inherited move method from the parent class `Person`. The jumping is quite janky because of the use of `setLocation(getX(), getY()-JUMP)`. I tried to incorporate a gradual increase such as 
+[[moving_and_jumping.mp4]]
+In this video, we can see the player moving and jumping, through the inherited move method from the parent class `Person`. The jumping is quite janky because of the use of `setLocation(getX(), getY()-JUMP)`. I tried to incorporate a gradual increase such as 
 ``` java 
 while(getY()>=FLOOR-JUMP){
 	setLocation(getX(), getY()-5);
@@ -109,11 +110,11 @@ public int round(double target){
 ### Sprite Setting 
 Whilst I had technically completed my test plan, I had not accounted for some of the problems which I may have encountered. One of them is that I had not checked that the player's sprite would revert back to the default after an attack sprite is displayed. 
 ![[attack_sprite_timing_error.mp4]]
-(attack_sprite_timing_error.mp4)
+[[attack_sprite_timing_error.mp4]]
 
 ![[attack_method_setimage_not_working.png]]
 I thought that it would be an easy fix like in the above image. Sadly this does not work. I was able to trace the point of vulnerability to the `wait2()` which I then tried to fix.
-![[dodgy_wait2_function.png]]
+![[dysfunctional_wait2_function.png]]
 As you can see in 
 ``` java 
 int ticks_remaining = ticks+831308756;
@@ -128,4 +129,4 @@ Today (01.10.26) I fixed the sprite setting issue. I realised that it was caused
 The fact that this solution works is making me consider a solution to the initial wait problem. As a result, in my next stage I might include a similar wait method with the decrementing number is stored in a super class outside of the method. It could be added to with the act method responsible for decreasing the cooldown value once per tick.
 Proof:
 ![[fixed_sprite_changes.mp4]]
-(fixed_sprite_changes.mp4)
+[[fixed_sprite_changes.mp4]]

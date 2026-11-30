@@ -115,7 +115,7 @@ ENDCLASS
 ```
 This change resulted in a collision system which I was happy with.
 ![[better_collision.mp4]]
-[better_collision.mp4]
+[[better_collision.mp4]]
 
 ### Tests 
 One of my tests ("Characters moving toward each other are stopped at an appropriate distance")  was not passed in the above video. But I have decided to move on. 
