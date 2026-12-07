@@ -1,4 +1,3 @@
-**­Analysis**
 
 My current idea for this project is for it to provide a simple, retro-themed fighting game for one player. It will involve using different moves, each controlled by appropriate key bindings, to tackle various opponents with equal power. Opponents would be generated based on the player’s options with extra attributes such as reaction time to make it fair. Further scaling of the project would include a difficulty slider or even different rounds fighting enemies of greater and greater strength or speed. This would challenge the user, making the game fun and engaging to play.
 
@@ -8,7 +7,7 @@ The embarkment of this project excites me as I can appreciate the dedication and
 
 For this project to be successful, it should allow a player to fight against a condition based bot. The player should have to balance various displayed attributes such as stamina and health whilst beating their opponent. Examples of the bot’s conditions may include the proximity of the player, the stamina of the player or the health of the bot.
 
-**Research**
+## **Market Research**
 
 ![Analysis](analysis/Attachments/Analysis.jpeg)
 
@@ -45,7 +44,7 @@ For this project to be successful, it should allow a player to fight against a c
 |The cohesion between the ground and background leads to a seemingly better designed product. This has been known to increase user acceptance rates and so I will aim to have the same.|The apparent monetary system displayed would not fit my game. Were I to implement it, there would not, at current state of planning, be many options of use. Thus I have decided that it is an unnecessary feature which causes conflict with the core mechanics of the game.|
 |I think that the idea of multiple enemies can add a layer of complexity to the game, supported by the zoom of the camera. This added complexity can easily be a worthwhile extension to the game.|The camera has a wide zoom which would not fit the cosy aesthetic of my game. It would be harder to achieve the desired effect of my game.|
 
-**Stakeholders**
+## **Stakeholders**
 
 My stake holders would likely be teenagers interested in computer science, between 14 and 19. This is because my research and experience shows that this demographic is the most likely to be engaged with similar media. Furthermore, this group tend to be socially active in both real life and online. This level of communication can be capitalised on for easier marketing. Subsequently, I will survey this demographic in order to determine features and implementations which may be successful and desirable in this game.
 
@@ -57,7 +56,7 @@ My Form Is Linked Below:
 
 [Bar Fight Consumer Research – Fill in form](https://forms.office.com/e/9AzvQMGWfr)
 
-**Consumer Research Findings**
+## **Consumer Research Findings**
 
 **  
 On a scale from 1->10, how much would you desire two or more moves?**
@@ -108,7 +107,7 @@ As a relatively highly requested addition, this would be very nice to add. It wo
 
 As another vehemently requested feature, this would be an interesting addition to the game, making it feel more challenging and having better scaling. This number could be tweaked also so that the further the player can progress in the game, the harder the enemies become to face.
 
-**Subsequent Requirements**
+## **Subsequent Requirements**
 
 |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|
@@ -131,6 +130,7 @@ As another vehemently requested feature, this would be an interesting addition t
 |6|Movement|A|Movement from left to right|This would enable the player to move their character from left to right with certain inputs. The game would likely use WASD format, as is conventional in this category.|My game would require the ability for the player to move around. This forms the basis for almost all similar games, including all of which I researched prior. I did not include this idea in my survey, due to it being typical.|10/10<br><br>(Necessary)|
 |B|||||
 ||C|||||
+## Success Criteria
 
 |   |   |   |   |
 |---|---|---|---|
@@ -144,6 +144,7 @@ As another vehemently requested feature, this would be an interesting addition t
 |5A|A simple menu screen item being a start button, with the power to start the game upon being clicked.|This allows the user to take agency over the starting of the game. The alternative would force the user to focus immediately after launching the game, where the fight would start as soon as it opens. This would be incredibly difficult and hence shall be thwarted.|It is also measurable, since it is binary in whether it is or isn’t implemented.|
 |4A|A health bar to hover over the player or enemies’ head and display their remaining health.|This addition to the HUD would allow easy tracking of health metrics, allowing the player to easily gauge the risk of the next exchange.|It is also measurable, since it is binary in whether it is or isn’t implemented.|
 |4B|A stamina bar to monitor and show the stamina of the player.|The feature would allow the player to keep track of their stamina. This is useful because this metric decreases on attacks. By keeping it visible, the player can time their attacks and engagements.|It is also measurable, since it is binary in whether it is or isn’t implemented.|
+## Possible Limitations
 
 |   |   |   |
 |---|---|---|
@@ -154,17 +155,18 @@ As another vehemently requested feature, this would be an interesting addition t
 |Initiating the game only upon the start button being pressed in older IDEs such as Greenfoot.|I think that this could be an issue due to the nature of how my enemy would work. I would use a stop function, but this would inhibit any input being detected and thus render the game unplayable.|I could either have two different scenes or blocks of code, or if I were to use Greenfoot, have two separate worlds. This would allow a flexibility that I would otherwise not have, at the cost of not having the same background without interfering.|
 |Stopping and starting the game with a pause button.|Similar to the above, it could be difficult to pause the game and take necessary inputs to affect the state of the game.|I could inhibit player inputs and set a globally accessible variable which would stop the bot from responding to the controlling conditions.|
 
-**Hardware Requirements**
+## Requirements
+### Hardware Requirements
 
 I will need a computer with a keyboard, capable of running Greenfoot version 3.9.0. For the distribution targeted at major Linux based operating systems, a specific CPU is not required. I can justify this choice by assuming that my target demographic uses an OS such as Ubuntu or Debian. This demographic needs the smallest minimum requirement, being only the necessary hardware to interact with the game. A keyboard is necessary to send inputs to the program.
 
 The screen of this device is not of great importance, due to its pixelated graphics.
 
-**Software Requirements**
+### Software Requirements
 
 The device will need to be running a Debian based system with Oracle JDK pre-installed. As well as this it should have a version of Java capable of interfacing with Greenfoot, my conducted research leads me to believe the recent version would need Java 21. Installing Greenfoot itself is free and works graphically with almost all desktop environments such as KDE Plasma or Gnome. On more advanced environments such as Hyprland, external tools and software may need to be installed for a smoother experience.
 
-**Sources**
+## **Sources**
 
 [https://www.greenfoot.org/doc/faq#:~:text=The%20Windows%20version%20of%20Greenfoot,on%20a%2032%2Dbit%20system](https://www.greenfoot.org/doc/faq"%20\l%20":~:text=The%20Windows%20version%20of%20Greenfoot,on%20a%2032%2Dbit%20system).
 
@@ -172,7 +174,7 @@ The device will need to be running a Debian based system with Oracle JDK pre-ins
 
 [https://www.greenfoot.org/version_history](https://www.greenfoot.org/version_history)
 
-**Computational Methods**
+## **Computational Methods**
 
 **What Makes This a Computable Task?**
 

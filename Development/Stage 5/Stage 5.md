@@ -1,5 +1,5 @@
 This stage is about designing and creating the start menu. It should feature a difficulty slider and start button. I plan to accomplish this my having a separate `World` class called `Start`. 
-![[start_menu_gui.png]]
+![[designing/start_menu_gui.png]]
 ## To Do List 
 ### Features 
 - [x] Start Screen Menu

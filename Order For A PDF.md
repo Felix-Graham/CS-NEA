@@ -3,7 +3,7 @@
 ![[shortList]]
 ![[Further Explanation of FTP Server]]
 ![[Further Exploration of BarFight]]
-![[Analysis.pdf]]
+![[Analysis]]
 # Designing 
 ![[developmentPlan]]
 
@@ -17,5 +17,7 @@
 ![[Stage 7]]
 ![[Stage 8]]
 ![[Additional Stage]]
+# End Testing 
+![[End Testing]]
 # References 
 ![[references]]

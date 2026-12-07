@@ -17,7 +17,7 @@ cp ~/cs/Coursework/Development/'Additional Stage'/screenshots/*.mp4 zipping_zone
 cp ~/cs/Coursework/Development/'Final Testing'/screenshots/*.mp4 zipping_zone/
 
 echo ".pdf"
-cp ~/cs/Coursework/"Order For A PDF.pdf" zipping_zone/"Writeup.pdf"
+cp ~/cs/Coursework/"*pdf" zipping_zone/"Writeup.pdf" # assumes one pdf in root directory
 echo "zipping..."
 zip -r result.zip zipping_zone/
 echo "done"

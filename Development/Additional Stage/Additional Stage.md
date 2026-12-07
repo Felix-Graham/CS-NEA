@@ -181,7 +181,7 @@ $b8a49d 'White' Carpet #b8a49d
 
 $5b371f Dark Leather Chair #5b371f
 ##### Result 
-![[pub background.jpg]]
+![[Development/Additional Stage/Art/pub background.jpg]]
 #### Start Menu
 I would like this to feel like the exterior of the venue, as if the play button is the player choosing to enter the pub and thus start the game. It will be a dark night, making the pub seem more inviting yet also dangerous. A few smashed windows would also add the the theme of combat for the game. 
 ##### Reference Image 1
@@ -221,7 +221,7 @@ $593c36 Intimidating Red Brick
 
 $53564d Building Concrete Grey 
 ##### Result 
-![[pub front.jpg]]
+![[Development/Additional Stage/Art/pub front.jpg]]
 #### Enemy 
 I would like to take inspiration from Robert Webb's 'Sir Digby Chicken Ceaser' to emphasize this rough and untidy look with all the added chaos. I feel that this presentation of a character encapsulates the energy of my game.
 
@@ -268,9 +268,9 @@ public Test {
 
 With this I was able to deduce the approximate size to be 80x160. 
 ##### Result 
-![[sir chicken digby ceaser.png]]
-![[sdcc_punch.png]]
-![[sdcc_kick.png]]
+![[Development/Additional Stage/Art/sir chicken digby ceaser.png]]
+![[Development/Additional Stage/Art/sdcc_punch.png]]
+![[Development/Additional Stage/Art/sdcc_kick.png]]
 I have resized this image such that it fits.
 
 #### Player 
@@ -280,8 +280,8 @@ With this direction I wanted to also re-create Ginger from the same skit. He is 
 I will use this as a reference image with Krita's system for this. As a result I will not need to find hex values in this image.
 ##### Result 
 ![[Development/Additional Stage/Art/ginger.png]]
-![[ginger_kick.png]]
-![[ginger_punch.png]]
+![[Development/Additional Stage/Art/ginger_kick.png]]
+![[Development/Additional Stage/Art/ginger_punch.png]]
 
 #### Difficulty Slider 
 Although I much prefer the new background (drawn above), it created a lack of room for the difficulty slider and start button. Here is how I will or have addressed these issues:
@@ -292,9 +292,9 @@ I like this approach because it gives the game a more natural start, being the p
 
 ##### Difficulty Slider
 Unlike the start button, I have completely re-designed how this functions. Outside the building in the start menu there is now an amusingly designed stand run by a man with three different items. 
-![[maximum aids.png]]
+![[Development/Additional Stage/Art/maximum aids.png]]
 These things are designed to imply an increase in difficulty with each step right. First is some half finished, broken glasses of apple juice, then to the right of that a full glass and finally a luminous green bucket. This hand:
-![[hand.png|74]]
+![[Development/Additional Stage/Art/hand.png|74]]
 will move from left to right under each of these wares. This makes the difficulty-by-thirds system far more obvious and adds to the style of the game.
 To ensure that my methods were functioning as intended for finding the appropriate difficulty via hand position, I used the `colour_by_third()` method one last time:
 ![[new slider testing.mp4]]

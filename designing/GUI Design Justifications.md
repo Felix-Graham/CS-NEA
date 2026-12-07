@@ -23,7 +23,7 @@ The background in the image above is a rough simplification. I plan to keep elem
 
 
 # Start Menu 
-![[start_menu_gui.png]]
+![[designing/start_menu_gui.png]]
 Like the main game GUI mock up, this is an abstraction of what I hope the actual thing looks like. Some features above are exaggerated so that they are quicker to find, and more obvious to make. Furthermore, there is no background image, hence the white background.
 I have this main menu in order to bridge the gap between loading the game and fighting. This allows the player to spend time selecting a difficulty and preparing themselves.
 
