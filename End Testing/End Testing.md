@@ -58,7 +58,7 @@ Despite this I do not expect significant losses in my player base, due to the ma
 My final OS to test would be MacOS. ==For this I asked my friend, Toby. His report is the following:== 
 
 ## Beta Testing 
-In order to ensure that my game was accessible to people other than myself, I designed a form using Microsoft Forms to send to my peers. It asked them to player the game, given with an attached `.gfar` file. The form asked the following:
+In order to ensure that my game was accessible to people other than myself, I designed a form using Microsoft Forms to send to my peers. I chose this group because it was most convenient whilst also hitting my primary stakeholders. The form asked them to play the game, given with an attached `.gfar` file. It asked the following:
 ``` form 
 1. How easy was it to play the game as a beginner?
 - [ ] Extremely Easy 
@@ -104,5 +104,22 @@ _ _ _ _ _
 7. How would you rate your overall experience of this product?
 _ _ _ _ _
 ```
+By choosing to sample this range, I was able to meet my target audience. Regrettably this survey also limited the range of people who would test it, due to them having a lot in common with each other in terms of demographics and interests. In future I would use a wider and more varied selection to achieve a broader audience for more varied feedback.
 ### Results 
 
+![[easy for a beginner.png]]
+![[rate.png]]
+![[challenge.png]]
+![[features effectively.png]]
+![[enjoyable features.png]]
+![[intuitive features.png]]
+![[experience.png]]Disappointingly, my game did not do as well with my stakeholders as I had thought it would. Many players reported trouble with finding the start button, which admittedly is less intuitive than I had thought. I would address this by adding a short tutorial for new players which would trigger once when loading into the game. This would ensure that they could have the best possible experience without being thrown into the deepend of my project. 
+## Summary of Testing 
+Overall I have a positive view on this game. I have met almost all of my success criteria, with the exception being a point which I chose to dismiss ([[Stage 6#Implementing Collision]]). 
+
+I am not, however, without anything to work on. As highlighted by my survey, my next steps would need to include an expansion of my user experience to make it easier for people to play. On top of this I would like to have had the chance to further vary the possibilities of the attack system, with additions including but not limited to combo moves and visual effects. 
+
+As well as the user experience, my form also revealed a lack of difficulty and player skill ceiling. I also identified this myself earlier in this document. 
+This would be a difficult problem to address. I could either slow down both characters and lower damage values. But this approach makes everything feel worse, especially due to the lack of proper collision. Were I to do this I would likely increase the world size such that the scale becomes significantly larger. This may lead to a better solution. 
+
+Finally, the form underlined the poor functionality of `stamina` in my game. I could fix this by decreasing the rate at which it regenerates, since at the moment it is quite fast. By doing either this or reducing the maximum amounts, I could also successfully slow down the pace of my game, making it into a more playable product.

@@ -119,3 +119,7 @@ public int get_random_in_range(int n1, int n2){ // where n2 > n1
 ```
 ## Drawing 
 All of the art in the game (as of 26/11/2026) has been drawn by me using Krita with relevant reference images. 
+
+## Windows 11 Graphics Compositor
+I searched this through Wikipedia in order to find differences in it to Wayland, which I use on my laptop and home PC. 
+Source: https://en.wikipedia.org/wiki/Desktop_Window_Manager 

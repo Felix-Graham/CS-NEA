@@ -16,11 +16,31 @@ The larger the value for a character's maximum or starting health, the larger th
 This button will sit in the top left corner, as my market research has led me to conclude is standard, due to the space freed up on the screen. Upon clicking, it will pause the game and change its sprite to reflect the state. In practice, pausing will look like stopping the movement of either player or enemy and halting the regeneration of stamina or cooldown.
 ## Characters
 The game will feature two characters, being the player and the enemy, both visible on the screen. Their movement will be shown live, making the game playable. I plan to draw sprites for each, matching them to the overall look of the game. The examples shown above are rough outlines of what I hope mine become. The size difference between the player and enemy character is intended, and hopefully will reflect plays with a higher difficulty, where the enemy is larger than the player. 
-## Controls Screen 
+## Controls Display 
 In the background of the scene will be a small display in the style of a bar's menu. It will have on it the various controls to perform basic actions such as move, punch, etc. I have chosen this style because it will reflect the general style of the game. This will increase the continuity of the game, making it feel better tuned and stylised. 
 ## Background 
 The background in the image above is a rough simplification. I plan to keep elements like the bottles, shelves and drinks, but with a more full scene. The scene created by it should feel dark and quite moody, like a small pub. 
 
+## Game View Criteria Table 
+
+| Element           | Justification (simplified)                                                                                                              | Measurability                              |
+| ---               | ---                                                                                                                                     | ---                                        |
+| Bars              | For the player to easily gauge their character's state at a given time.                                                                 | Accurate colours?                          |
+| ^                 | ^                                                                                                                                       | Suitably visible?                          |
+| ^                 | ^                                                                                                                                       | Size corresponds to maximum value?         |
+| Play/Pause Button | An icon for the player to click to play/pause/resume the game. Should also reflect if the game is paused or not.                        | Accurate colours?                          |
+| ^                 | ^                                                                                                                                       | Suitable visible?                          |
+| ^                 | ^                                                                                                                                       | Sprite updates to reflect state?           |
+| Characters        | Sprites for the user to see the character they're controlling. Should respond to input as appropriate.                                  | Accurate colours?                          |
+| ^                 | ^                                                                                                                                       | Suitably visible?                          |
+| ^                 | ^                                                                                                                                       | Controlled character easily identifiable?  |
+| ^                 | ^                                                                                                                                       | Input has a corresponding visual reaction? |
+| Controls Display  | A small area displaying various inputs which relate to various moves the player's character can perform including moving and attacking. | Accurate colours?                          |
+| ^                 | ^                                                                                                                                       | Suitably visible?                          |
+| ^                 | ^                                                                                                                                       | Easy to see for new players?               |
+| Background        | Adds to the scene of the game, making it more immersive.                                                                                | Accurate colours?                          |
+| ^                 | ^                                                                                                                                       | Suitably visible?                          |
+| ^                 | ^                                                                                                                                       | Fits everything else in theme?             |
 
 # Start Menu 
 ![[designing/start_menu_gui.png]]
@@ -34,3 +54,15 @@ The difficulty slider above is coloured based on its difficulty. The cursor/sele
 The large size of the start button is designed to reflect its significance in the menu. It is on the right because my target audience will likely read from left to right, meaning that they will see the difficulty slider first and respond to that before pressing play. The triangle inside the play button is designed as the general symbol for 'play', in music, video or games. Due to this being so universal, I will likely remove the label above it. This would further centre it and remove unnecessary detail.
 ## Title 
 The title sits above everything else, making it the first thing seen. Its audacity is similar to its competitors, thus it should make the game better known. The font above is a placeholder font for what would either be a hand drawn title, or a better font. 
+## Start Menu Criteria Table 
+
+| Element           | Justification (simplified)                                                                                                                 | Measurability               |
+| ---               | ---                                                                                                                                        | ---                         |
+| Difficulty Slider | Allows the player to select a difficulty at which to play the game. It should be obvious for the user which difficulty they have selected. | Fits in with the theme?     |
+| ^                 | ^                                                                                                                                          | Clear function?             |
+| ^                 | ^                                                                                                                                          | Clear levels of difficulty? |
+| Start Button      | Element in the start menu which starts the game when clicked.                                                                              | Fits in with the theme?     |
+| ^                 | ^                                                                                                                                          | Clear function?             |
+| Title             | Declares the title of the game and introduces the player to the overarching themes of the game.                                            | Fits in with the theme?     |
+| ^                 | ^                                                                                                                                          | ^                           |
+| ^                 | ^                                                                                                                                          | ^                           |
