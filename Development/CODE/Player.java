@@ -22,7 +22,7 @@ public class Player extends Person
     public final double COOLDOWN_PUNCH = 0.2;
     public final double COOLDOWN_KICK = 0.5;
     public final int STAMINA_DRAIN_KICK = 20;
-    public final static int DAMAGE_KICK = 5;
+    public final static int DAMAGE_KICK = 15;
     public final static int KNOCKBACK_PUNCH = 15;
     public final static int KNOCKBACK_KICK = 25;
     public final static int RANGE_KICK = 130;
