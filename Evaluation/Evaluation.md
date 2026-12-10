@@ -1,4 +1,4 @@
-## Success Criteria
+t## Success Criteria
 
 Below I have compared the final state of my game with the success criteria I set out to achieve. Whilst I have been unable to complete each point due to various limitations and issues, the vast majority have been accurately labelled '==Fully Implemented=='.  
 |---|---|---|---|---|
