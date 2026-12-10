@@ -1,5 +1,8 @@
-# Development Plan
+## Structure Diagram 
+In order to decompose the way in which I will code my game, breaking it into stages, I will create a structure diagram so that I can map out the necessary features of my game in terms of sub-problems. This will be helpful, allowing me to break down this problem in a visual representation.
+![[structureDiagram.png]]
 
+## Stage Planning
 
 | Stage | Involves                                | Success Criteria                                                                                                                                                                                                                                                                                                                                                              | Success Indicator                                                                                                                                                                                      | desirable essential                                         |
 | ----- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------- |
